@@ -2,11 +2,6 @@ import { notFound } from 'next/navigation';
 import { Header, Footer, CTA, JsonLd } from '../../components';
 import { StickyArticleToc } from '../../sticky-article-toc';
 import { blogBasics, blogDetails, blogPosts, site } from '../../data';
-import { PhilippinesRemoteAccessArticle, remoteAccessDescription, remoteAccessSlug, remoteAccessTitle, remoteAccessUrl } from './philippines-remote-access-article';
-import { incidentResponseDescription, incidentResponseSlug, incidentResponseTitle, incidentResponseUrl, PhilippinesIncidentResponseArticle } from './philippines-incident-response-article';
-import { businessContinuityDescription, businessContinuitySlug, businessContinuityTitle, businessContinuityUrl, PhilippinesBusinessContinuityArticle } from './philippines-business-continuity-article';
-import { paymentChangeDescription, paymentChangeSlug, paymentChangeTitle, paymentChangeUrl, PhilippinesPaymentChangeArticle } from './philippines-payment-change-article';
-import { accountRecoveryDescription, accountRecoverySlug, accountRecoveryTitle, accountRecoveryUrl, PhilippinesAccountRecoveryArticle } from './philippines-account-recovery-article';
 import { topVirtualAssistantCompaniesDescription, topVirtualAssistantCompaniesSlug, topVirtualAssistantCompaniesTitle, topVirtualAssistantCompaniesUrl, TopVirtualAssistantCompaniesArticle } from './top-virtual-assistant-companies-article';
 import { EditorialAutoNavigator } from '../../editorial-toc';
 import { resolveArticleHero } from '../../editorial';
@@ -25,52 +20,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (slug === accountRecoverySlug) {
-    return {
-      title: accountRecoveryTitle,
-      description: accountRecoveryDescription,
-      alternates: { canonical: accountRecoveryUrl },
-      openGraph: { title: accountRecoveryTitle, description: accountRecoveryDescription, url: accountRecoveryUrl, siteName: site.brand, type: 'article' },
-    };
-  }
   if (slug === topVirtualAssistantCompaniesSlug) {
     return {
       title: topVirtualAssistantCompaniesTitle,
       description: topVirtualAssistantCompaniesDescription,
       alternates: { canonical: topVirtualAssistantCompaniesUrl },
       openGraph: { title: topVirtualAssistantCompaniesTitle, description: topVirtualAssistantCompaniesDescription, url: topVirtualAssistantCompaniesUrl, siteName: site.brand, type: 'article' },
-    };
-  }
-  if (slug === paymentChangeSlug) {
-    return {
-      title: paymentChangeTitle,
-      description: paymentChangeDescription,
-      alternates: { canonical: paymentChangeUrl },
-      openGraph: { title: paymentChangeTitle, description: paymentChangeDescription, url: paymentChangeUrl, siteName: site.brand, type: 'article' },
-    };
-  }
-  if (slug === businessContinuitySlug) {
-    return {
-      title: businessContinuityTitle,
-      description: businessContinuityDescription,
-      alternates: { canonical: businessContinuityUrl },
-      openGraph: { title: businessContinuityTitle, description: businessContinuityDescription, url: businessContinuityUrl, siteName: site.brand, type: 'article' },
-    };
-  }
-  if (slug === incidentResponseSlug) {
-    return {
-      title: incidentResponseTitle,
-      description: incidentResponseDescription,
-      alternates: { canonical: incidentResponseUrl },
-      openGraph: { title: incidentResponseTitle, description: incidentResponseDescription, url: incidentResponseUrl, siteName: site.brand, type: 'article' },
-    };
-  }
-  if (slug === remoteAccessSlug) {
-    return {
-      title: remoteAccessTitle,
-      description: remoteAccessDescription,
-      alternates: { canonical: remoteAccessUrl },
-      openGraph: { title: remoteAccessTitle, description: remoteAccessDescription, url: remoteAccessUrl, siteName: site.brand, type: 'article' },
     };
   }
   const post = blogPosts.find((item) => item.slug === slug);
@@ -95,12 +50,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  if (slug === accountRecoverySlug) return <PhilippinesAccountRecoveryArticle />;
   if (slug === topVirtualAssistantCompaniesSlug) return <TopVirtualAssistantCompaniesArticle />;
-  if (slug === paymentChangeSlug) return <PhilippinesPaymentChangeArticle />;
-  if (slug === businessContinuitySlug) return <PhilippinesBusinessContinuityArticle />;
-  if (slug === incidentResponseSlug) return <PhilippinesIncidentResponseArticle />;
-  if (slug === remoteAccessSlug) return <PhilippinesRemoteAccessArticle />;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const detail = blogDetails[post.slug as DetailSlug];
