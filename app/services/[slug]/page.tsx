@@ -1,3 +1,5 @@
+import { MappedServiceBrief, NewPublishedService } from "../published-service-catalog";
+import { publishedServiceMetadata, publishedServiceSlugs, serviceBriefs } from "../published-service-data";
 const fieldPhotos: Record<string,[string,string]> = {"executive-administration": ["/design-photography/8133880.webp", "a woman in black blazer holding a notebook"], "ecommerce-operations": ["/design-photography/7857553.webp", "woman standing next to a desk with a laptop and cardboard boxes and writing on paper"], "real-estate-administration": ["/design-photography/7652176.webp", "a group of people having a meeting in the office"], "healthcare-administration": ["/design-photography/8867185.webp", "Support specialists working at their computers"], "legal-administrative-support": ["/design-photography/9052297.webp", "woman holding a notebook and talking"], "bookkeeping-support": ["/design-photography/35029019.webp", "business desk with financial documents and cash"], "customer-experience": ["/design-photography/8867267.webp", "call center agent working"], "digital-marketing-operations": ["/design-photography/5710191.webp", "concentrated asian women working on laptop in cafe"], "sales-development-support": ["/design-photography/7163386.webp", "employees using a laptop in the office"], "project-coordination": ["/design-photography/7693730.webp", "group of men and women looking at a laptop and working together"], "operations-support": ["/design-photography/3931504.webp", "diverse business team working on laptop in modern office"]};
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -10,11 +12,13 @@ const servicesUrl = `${baseUrl}/services`;
 type ServicePageProps = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  return fleetServices.map((service) => ({ slug: service.slug }));
+  return [...new Set([...fleetServices.map(service => service.slug), ...publishedServiceSlugs])].map(slug => ({ slug }));
 }
 
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
   const { slug } = await params;
+  const brief = serviceBriefs[slug];
+  if (brief) return publishedServiceMetadata(brief, slug);
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return {};
   const url = `${servicesUrl}/${service.slug}`;
@@ -28,6 +32,11 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
 
 export default async function ServicePage({ params }: ServicePageProps) {
   const { slug } = await params;
+  const brief = serviceBriefs[slug];
+  if (brief && !brief.existing) {
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+  }
+
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
   const url = `${servicesUrl}/${service.slug}`;
@@ -62,7 +71,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
             </div>
           </div>
           <div className="service-hero-art">
-            <img src={fieldPhotos[service.slug][0]} alt={fieldPhotos[service.slug][1]} width={service.hero.width} height={service.hero.height} loading="eager" fetchPriority="high" style={{ objectPosition: service.slug === "legal-administrative-support" ? "center top" : service.hero.position }} />
+            <img src={brief?.photo ?? fieldPhotos[service.slug][0]} alt={brief?.alt ?? fieldPhotos[service.slug][1]} width={service.hero.width} height={service.hero.height} loading="eager" fetchPriority="high" style={{ objectPosition: service.slug === "legal-administrative-support" ? "center top" : service.hero.position }} />
             <p className="service-hero-note">Practical support. Clear responsibilities.</p>
           </div>
         </div>
@@ -77,7 +86,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
         <div><p className="service-kicker" style={{ color: '#fff' }}>Put the lane on paper</p><h2>Bring the recurring work and one real exception.</h2><p>We can use them to frame the inputs, permissions, review owner, and first sample for a Philippines-based role.</p></div>
         <a className="btn lilac" href="/contact-us">Request a role brief</a>
       </section>
-    </main>
+    <MappedServiceBrief slug={slug} /></main>
     <Footer />
   </>;
 }

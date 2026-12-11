@@ -1,0 +1,1334 @@
+{
+  "accounts-receivable-outsourcing-philippines": {
+    "existing": false,
+    "title": "Outsourced Accounts Receivable and Collections Support",
+    "group": "finance",
+    "deliverable": "An AR operating pack with invoice references, unapplied cash, aging and collection worklists.",
+    "example": "A deposit covers two invoices but the remittance lists only one. Stage the supported portion and refer the balance to the cash application owner.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An AR operating pack with invoice references, unapplied cash, aging and collection worklists.",
+    "workflow": [
+      {
+        "title": "Customer Invoicing and Billing Accuracy Checks",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Payment Follow-Up and Collections Cadence",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Cash Application and AR Aging Reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An AR operating pack with invoice references, unapplied cash, aging and collection worklists."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An AR operating pack with invoice references, unapplied cash, aging and collection worklists."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/accounts-receivable-outsourcing-philippines.jpg",
+    "alt": "An anonymous workstation between appointments during Ecommerce Operations Support"
+  },
+  "accounts-payable-processing-outsourcing-services": {
+    "existing": false,
+    "title": "Accounts Payable Processing Outsourcing Services",
+    "group": "finance",
+    "deliverable": "An AP validation worklist with invoice-to-receipt links, exceptions and authorized posting handoff.",
+    "example": "A purchase order quantity differs from the receipt total. Keep the mismatch in the review queue and leave posting to the AP owner.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An AP validation worklist with invoice-to-receipt links, exceptions and authorized posting handoff.",
+    "workflow": [
+      {
+        "title": "Vendor invoice intake and data entry",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Three-way matching and approval routing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payment run preparation and vendor statement reconciliation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An AP validation worklist with invoice-to-receipt links, exceptions and authorized posting handoff."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An AP validation worklist with invoice-to-receipt links, exceptions and authorized posting handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/accounts-payable-processing-outsourcing-services.jpg",
+    "alt": "Preparing an item for handoff during Sales Development Support"
+  },
+  "bank-reconciliation-services": {
+    "existing": false,
+    "title": "Reconciliations & Financial Controls",
+    "group": "finance",
+    "deliverable": "A bank reconciliation worksheet with matched entries, reconciling items and reviewer sign-off.",
+    "example": "A deposit clears after the statement date. Record it as a timing difference and link the next-period evidence before clearing the item.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A bank reconciliation worksheet with matched entries, reconciling items and reviewer sign-off.",
+    "workflow": [
+      {
+        "title": "Monthly bank and account reconciliation process",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Internal control checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Documented workflows and task tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A bank reconciliation worksheet with matched entries, reconciling items and reviewer sign-off."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A bank reconciliation worksheet with matched entries, reconciling items and reviewer sign-off."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/bank-reconciliation-services.jpg",
+    "alt": "A colleague explaining one small detail during Bookkeeping Support Services"
+  },
+  "invoicing-and-billing-outsourcing": {
+    "existing": false,
+    "title": "Invoicing & Billing Services",
+    "group": "finance",
+    "deliverable": "A billing batch with source documents, supported invoice amounts and a list of unresolved variances.",
+    "example": "A time entry is approved with no billing rate attached. Mark the draft incomplete and ask the owner for the applicable rate before submission.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A billing batch with source documents, supported invoice amounts and a list of unresolved variances.",
+    "workflow": [
+      {
+        "title": "Invoice creation and accuracy checks",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Billing cycle management",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Dispute reduction through correct amounts",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A billing batch with source documents, supported invoice amounts and a list of unresolved variances."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A billing batch with source documents, supported invoice amounts and a list of unresolved variances."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/invoicing-and-billing-outsourcing.jpg",
+    "alt": "Checking a discrepancy against a second source during Accounts Payable Processing"
+  },
+  "payroll-processing-outsourcing-philippines": {
+    "existing": false,
+    "title": "Payroll Processing Outsourcing in the Philippines",
+    "group": "finance",
+    "deliverable": "A payroll preparation file with approved time, change records and items awaiting controller review.",
+    "example": "A revised employee schedule arrives after payroll cutoff. Log the source and ask the payroll owner to confirm which period should carry it.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A payroll preparation file with approved time, change records and items awaiting controller review.",
+    "workflow": [
+      {
+        "title": "Payroll data collection and timesheet validation",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Payslip preparation and pay-run reconciliation workflows",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payroll reporting, record organization and audit-ready documentation",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A payroll preparation file with approved time, change records and items awaiting controller review."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A payroll preparation file with approved time, change records and items awaiting controller review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payroll-processing-outsourcing-philippines.jpg",
+    "alt": "A detail of the actual tools in use during Bookkeeping Cleanup and Catch-Up"
+  },
+  "outsourced-accountant-philippines": {
+    "existing": false,
+    "title": "Dedicated Outsourced Accountant or Full Accounting Team",
+    "group": "finance",
+    "deliverable": "A staffing brief with recurring accounting tasks, expected workpapers and supervision responsibilities.",
+    "example": "A buyer asks one role to both prepare and approve payments. Use the scope conversation to define separate preparation and approval ownership.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A staffing brief with recurring accounting tasks, expected workpapers and supervision responsibilities.",
+    "workflow": [
+      {
+        "title": "Team structure (Accounting Manager, Associates, Subject Matter Experts)",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Engagement models and pricing basis",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Onboarding and coordination process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A staffing brief with recurring accounting tasks, expected workpapers and supervision responsibilities."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A staffing brief with recurring accounting tasks, expected workpapers and supervision responsibilities."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-accountant-philippines.jpg",
+    "alt": "A brief question between two colleagues during Project Coordination Support"
+  },
+  "bir-compliance-accounting": {
+    "existing": false,
+    "title": "BIR Compliance & Audit-Ready Accounting",
+    "group": "finance",
+    "deliverable": "A Philippine tax calendar and evidence packet for review by qualified advisers or the authorized filer.",
+    "example": "A receipt uses an older taxpayer name. Flag the mismatch and obtain the current source details through the designated review path.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A Philippine tax calendar and evidence packet for review by qualified advisers or the authorized filer.",
+    "workflow": [
+      {
+        "title": "BIR filing and deadline management",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Audit-ready record keeping",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Compliance review and controls",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A Philippine tax calendar and evidence packet for review by qualified advisers or the authorized filer."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A Philippine tax calendar and evidence packet for review by qualified advisers or the authorized filer."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/bir-compliance-accounting.jpg",
+    "alt": "Finishing the last open item before leaving during Real Estate Administration Services"
+  },
+  "cloud-accounting-setup": {
+    "existing": false,
+    "title": "Cloud Accounting Migration & Optimization (Xero / QuickBooks Online)",
+    "group": "finance",
+    "deliverable": "A cloud accounting setup checklist, migration mapping and opening balance reconciliation.",
+    "example": "A migration imports inactive customers as active. Separate the affected records for the system owner before confirming the new workspace.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A cloud accounting setup checklist, migration mapping and opening balance reconciliation.",
+    "workflow": [
+      {
+        "title": "Migration scope and timeline",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "System configuration and chart of accounts setup",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Post-implementation optimization and handover",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A cloud accounting setup checklist, migration mapping and opening balance reconciliation."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A cloud accounting setup checklist, migration mapping and opening balance reconciliation."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/cloud-accounting-setup.jpg",
+    "alt": "Receiving the first work item of a shift during Bookkeeping Support Services"
+  },
+  "payment-disbursal-management": {
+    "existing": false,
+    "title": "Supplier Payment Disbursal & Remittance Scheduling",
+    "group": "finance",
+    "deliverable": "A proposed payment batch with payee record checks, approvals and unresolved disbursement exceptions.",
+    "example": "Bank details change shortly before a scheduled payout. Pause the item and have the authorized owner verify the change against the accepted procedure.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A proposed payment batch with payee record checks, approvals and unresolved disbursement exceptions.",
+    "workflow": [
+      {
+        "title": "Remittance Date Setting",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Supplier Payment Runs",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Payment Status Tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A proposed payment batch with payee record checks, approvals and unresolved disbursement exceptions."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A proposed payment batch with payee record checks, approvals and unresolved disbursement exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/payment-disbursal-management.jpg",
+    "alt": "A colleague explaining one small detail during Recruitment Scheduling"
+  },
+  "procure-to-pay-outsourcing": {
+    "existing": false,
+    "title": "Full Cycle Procure-to-Pay (P2P) Management",
+    "group": "finance",
+    "deliverable": "A purchase-to-payment tracker connecting approvals, POs, receipts, invoices and downstream holds.",
+    "example": "A purchase is delivered before the PO status shows approval. Record the receipt and refer authorization to procurement before moving to payment.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A purchase-to-payment tracker connecting approvals, POs, receipts, invoices and downstream holds.",
+    "workflow": [
+      {
+        "title": "Invoice Receipt",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Ledger Entry",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Final Payment Disbursement",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A purchase-to-payment tracker connecting approvals, POs, receipts, invoices and downstream holds."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A purchase-to-payment tracker connecting approvals, POs, receipts, invoices and downstream holds."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/procure-to-pay-outsourcing.jpg",
+    "alt": "Looking up a reference before making a decision during Payroll Support Virtual Assistant"
+  },
+  "insurance-payment-posting": {
+    "existing": false,
+    "title": "Accounts Receivable & Payment Posting for Insurance Claims",
+    "group": "sector",
+    "deliverable": "A remittance posting preparation file with claim links, payment details and unmatched exceptions.",
+    "example": "A remittance includes two similar patient references. Keep the line unposted and escalate the match to the authorized billing reviewer.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A remittance posting preparation file with claim links, payment details and unmatched exceptions.",
+    "workflow": [
+      {
+        "title": "Payment posting process",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Accounts receivable follow-up workflow",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Reconciliation and reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A remittance posting preparation file with claim links, payment details and unmatched exceptions."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A remittance posting preparation file with claim links, payment details and unmatched exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/insurance-payment-posting.jpg",
+    "alt": "Sorting completed and outstanding work during Healthcare Administration Outsourcing"
+  },
+  "healthcare-administration": {
+    "existing": true,
+    "title": "Healthcare Insurance Verification Outsourcing",
+    "group": "sector",
+    "deliverable": "A coverage verification record with inquiry date, source, documented benefits and discrepancies to review.",
+    "example": "A portal result shows active coverage while the payer’s reply lists a different effective date. Preserve both sources and route the conflicting dates to the authorized billing owner.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A coverage verification record with inquiry date, source, documented benefits and discrepancies to review.",
+    "workflow": [
+      {
+        "title": "Pre-service coverage and eligibility checks",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Benefit, deductible and copay documentation",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Verification logging, discrepancy flags and payer follow-up tracking",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A coverage verification record with inquiry date, source, documented benefits and discrepancies to review."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A coverage verification record with inquiry date, source, documented benefits and discrepancies to review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/healthcare-administration.jpg",
+    "alt": "A practical bottleneck being resolved during Healthcare Administration Outsourcing"
+  },
+  "claims-processing-outsourcing-philippines": {
+    "existing": false,
+    "title": "Insurance Claims Data Entry and Follow-Up Support Philippines",
+    "group": "sector",
+    "deliverable": "A claims worklist with document status, insurer responses and escalations for qualified review.",
+    "example": "A payer asks for a missing attachment. Track the request and route the disclosure to staff authorized to release the record.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A claims worklist with document status, insurer responses and escalations for qualified review.",
+    "workflow": [
+      {
+        "title": "Scope of Claims Support Handled (intake data entry, document indexing, status follow-up)",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Accuracy, Turnaround and Quality Review Process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Data Security, Confidentiality and Reporting Setup",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A claims worklist with document status, insurer responses and escalations for qualified review."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A claims worklist with document status, insurer responses and escalations for qualified review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/claims-processing-outsourcing-philippines.jpg",
+    "alt": "Following up on one missing piece during Legal Administrative Support"
+  },
+  "claims-verification-and-authentication": {
+    "existing": false,
+    "title": "Claim Verification & Authentication Services",
+    "group": "sector",
+    "deliverable": "A claims verification checklist with reconciled identifiers, source documents and unresolved discrepancies.",
+    "example": "A claim reference in the portal differs from the submitted confirmation. Preserve both identifiers so the claim owner can establish the match.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A claims verification checklist with reconciled identifiers, source documents and unresolved discrepancies.",
+    "workflow": [
+      {
+        "title": "Verification and authentication procedures",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "End-to-end claim processing stages",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality check and reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A claims verification checklist with reconciled identifiers, source documents and unresolved discrepancies."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A claims verification checklist with reconciled identifiers, source documents and unresolved discrepancies."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/claims-verification-and-authentication.jpg",
+    "alt": "Checking a discrepancy against a second source during Legal Administrative Support"
+  },
+  "executive-administration": {
+    "existing": true,
+    "title": "Dedicated Executive Assistant Support Team in the Philippines",
+    "group": "admin",
+    "deliverable": "A calendar and follow-up brief with agreed priorities, decision items and meeting materials ready for review.",
+    "example": "Two leadership requests compete for a final meeting slot. Summarize who needs to decide and by when, then send the calendar owner the viable options before moving either meeting.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with a current source record, task deadline and a named decision owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A calendar and follow-up brief with agreed priorities, decision items and meeting materials ready for review.",
+    "workflow": [
+      {
+        "title": "Executive Support Responsibilities (calendar, inbox, research, document preparation, follow-ups, meeting briefs)",
+        "description": "Start with a current source record, task deadline and a named decision owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Onboarding and Daily Operating Rhythm (executive preferences capture, task intake channel, daily task log, check-in schedule)",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality, Confidentiality and Handover Controls (access permissions, backup coverage, task documentation, escalation path)",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A calendar and follow-up brief with agreed priorities, decision items and meeting materials ready for review."
+      }
+    ],
+    "start": "Bring a current source record, task deadline and a named decision owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A calendar and follow-up brief with agreed priorities, decision items and meeting materials ready for review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a current source record, task deadline and a named decision owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/executive-administration.jpg",
+    "alt": "A detail of the actual tools in use during Executive Administration Outsourcing"
+  },
+  "ecommerce-operations": {
+    "existing": true,
+    "title": "Ecommerce Operations Outsourcing in the Philippines",
+    "group": "commerce",
+    "deliverable": "An order and product worklist with listing revisions, shipment exceptions and returns handoffs.",
+    "example": "A supplier changes a product’s pack size after orders are placed. Flag affected orders and give the catalog owner the proposed correction before changing buyer-facing details.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An order and product worklist with listing revisions, shipment exceptions and returns handoffs.",
+    "workflow": [
+      {
+        "title": "Order processing and fulfillment coordination",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Product listing and catalog maintenance",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Customer service and returns handling",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An order and product worklist with listing revisions, shipment exceptions and returns handoffs."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An order and product worklist with listing revisions, shipment exceptions and returns handoffs."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/ecommerce-operations.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Ecommerce Operations Support"
+  },
+  "order-processing-outsourcing": {
+    "existing": false,
+    "title": "Order Processing and Order Entry Services",
+    "group": "commerce",
+    "deliverable": "An order processing queue with verified details, handoff status and fulfillment exceptions.",
+    "example": "A marketplace sells an item after the warehouse has flagged it out of stock. Capture both records and route it to the fulfillment owner for an approved customer update.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An order processing queue with verified details, handoff status and fulfillment exceptions.",
+    "workflow": [
+      {
+        "title": "Order entry workflow and cycle-time reduction",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Inventory management and real-time data integration",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Transaction accuracy and QA controls",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An order processing queue with verified details, handoff status and fulfillment exceptions."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An order processing queue with verified details, handoff status and fulfillment exceptions."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/order-processing-outsourcing.jpg",
+    "alt": "Preparing an item for handoff during Accounts Payable Processing"
+  },
+  "amazon-seller-account-support-virtual-assistant": {
+    "existing": false,
+    "title": "Amazon Seller Account Support Virtual Assistants in the Philippines",
+    "group": "commerce",
+    "deliverable": "A seller account support worklist with listing changes, marketplace cases and owner approvals.",
+    "example": "A marketplace warning arrives while a listing edit is queued. Record the notice and ask the seller owner to approve next steps.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A seller account support worklist with listing changes, marketplace cases and owner approvals.",
+    "workflow": [
+      {
+        "title": "Seller account management and listing optimization",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Order, inventory and returns processing",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Customer message handling and performance-metric monitoring",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A seller account support worklist with listing changes, marketplace cases and owner approvals."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A seller account support worklist with listing changes, marketplace cases and owner approvals."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/amazon-seller-account-support-virtual-assistant.jpg",
+    "alt": "One person reviewing a routine correction during Customer Experience Support"
+  },
+  "product-data-entry-outsourcing-philippines": {
+    "existing": false,
+    "title": "Data Entry Clerk Outsourcing in the Philippines for Product and Catalog Data",
+    "group": "commerce",
+    "deliverable": "A product listing import with required attributes, approved sources and exception notes.",
+    "example": "A source sheet changes a color code for only one variation. Confirm the affected SKU and have the catalog owner review the edited row before upload.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A product listing import with required attributes, approved sources and exception notes.",
+    "workflow": [
+      {
+        "title": "Product catalog and SKU data entry",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Data cleansing, validation and accuracy checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Secure handling, turnaround times and reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A product listing import with required attributes, approved sources and exception notes."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A product listing import with required attributes, approved sources and exception notes."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/product-data-entry-outsourcing-philippines.jpg",
+    "alt": "A colleague explaining one small detail during QuickBooks Virtual Assistant for Financial Data Organization"
+  },
+  "real-estate-administration": {
+    "existing": true,
+    "title": "Real Estate Lead Follow-Up Virtual Assistants in the Philippines",
+    "group": "sector",
+    "deliverable": "A lead follow-up record with next contact date, consent status and an agent handoff.",
+    "example": "A lead requests details about lease terms during a callback. Confirm preferred availability and supply the agent with the exact question for review without committing to terms.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A lead follow-up record with next contact date, consent status and an agent handoff.",
+    "workflow": [
+      {
+        "title": "Lead response, follow-up sequences and appointment setting",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "CRM updates and listing data entry",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Transaction coordination and client communication support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A lead follow-up record with next contact date, consent status and an agent handoff."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A lead follow-up record with next contact date, consent status and an agent handoff."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/real-estate-administration.jpg",
+    "alt": "A check before sending something out during Real Estate Administration Services"
+  },
+  "legal-administrative-support": {
+    "existing": true,
+    "title": "Offshore Administrative Support and Virtual Assistants in the Philippines",
+    "group": "sector",
+    "deliverable": "An inbox and document task list tied to approved access, named owners and handoff deadlines.",
+    "example": "A message requests that a restricted file be sent to an unfamiliar external address. Keep the attachment in the approved system and ask the owner to confirm the recipient and permission.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the authorized source record, task-specific access and the designated professional reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An inbox and document task list tied to approved access, named owners and handoff deadlines.",
+    "workflow": [
+      {
+        "title": "Executive and calendar administration",
+        "description": "Start with the authorized source record, task-specific access and the designated professional reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Email, inbox and document handling",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Data entry and records upkeep",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An inbox and document task list tied to approved access, named owners and handoff deadlines."
+      }
+    ],
+    "start": "Bring the authorized source record, task-specific access and the designated professional reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An inbox and document task list tied to approved access, named owners and handoff deadlines."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the authorized source record, task-specific access and the designated professional reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/legal-administrative-support.jpg",
+    "alt": "An informal walk-through in the working space during Management Reporting Support"
+  },
+  "contract-management-outsourcing-philippines": {
+    "existing": false,
+    "title": "HR and Payroll Administration Outsourcing Philippines",
+    "group": "admin",
+    "deliverable": "An HR and payroll administration calendar with onboarding tasks, source records and a named review owner.",
+    "example": "A new employee’s status changes shortly before a scheduled export. Hold the affected row for HR confirmation and proceed with the approved rest of the worklist.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with a current source record, task deadline and a named decision owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An HR and payroll administration calendar with onboarding tasks, source records and a named review owner.",
+    "workflow": [
+      {
+        "title": "Payroll processing support",
+        "description": "Start with a current source record, task deadline and a named decision owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Compliance-aware HR administration",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Employee records and onboarding administration",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An HR and payroll administration calendar with onboarding tasks, source records and a named review owner."
+      }
+    ],
+    "start": "Bring a current source record, task deadline and a named decision owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An HR and payroll administration calendar with onboarding tasks, source records and a named review owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a current source record, task deadline and a named decision owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/contract-management-outsourcing-philippines.jpg",
+    "alt": "The person responsible taking a call during Executive Administration Outsourcing"
+  },
+  "customer-experience": {
+    "existing": true,
+    "title": "Multilingual Customer Support Outsourcing from the Philippines",
+    "group": "commerce",
+    "deliverable": "A channel and language coverage plan, review examples and a route for unresolved or sensitive requests.",
+    "example": "A bilingual agent receives a case containing wording outside the approved translated script. Record the source text, keep the meaning intact and ask the designated language reviewer to approve the answer.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the verified order or case reference and current customer or return policy. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A channel and language coverage plan, review examples and a route for unresolved or sensitive requests.",
+    "workflow": [
+      {
+        "title": "Language Coverage and Channel Setup (email, chat, phone, social)",
+        "description": "Start with the verified order or case reference and current customer or return policy. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Agent Screening, Language Assessment and Training Process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality Monitoring, Escalation Rules and Reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A channel and language coverage plan, review examples and a route for unresolved or sensitive requests."
+      }
+    ],
+    "start": "Bring the verified order or case reference and current customer or return policy. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A channel and language coverage plan, review examples and a route for unresolved or sensitive requests."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the verified order or case reference and current customer or return policy. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/customer-experience.jpg",
+    "alt": "A quiet moment immediately after the task during Customer Experience Support"
+  },
+  "digital-marketing-operations": {
+    "existing": true,
+    "title": "Digital Marketing Specialist Teams",
+    "group": "growth",
+    "deliverable": "A publication and site-update worklist with source assets, approval dates and review status.",
+    "example": "A landing page update depends on a client quote whose permission is unclear. Prepare the changes in staging and flag the quote as pending before the publisher reviews the page.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with approved brand material, source facts and the publisher’s review rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A publication and site-update worklist with source assets, approval dates and review status.",
+    "workflow": [
+      {
+        "title": "Website Improvement",
+        "description": "Start with approved brand material, source facts and the publisher’s review rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Social Footprint Development",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Business Visibility Initiatives",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A publication and site-update worklist with source assets, approval dates and review status."
+      }
+    ],
+    "start": "Bring approved brand material, source facts and the publisher’s review rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A publication and site-update worklist with source assets, approval dates and review status."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved brand material, source facts and the publisher’s review rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/digital-marketing-operations.jpg",
+    "alt": "Looking up a reference before making a decision during Digital Marketing Operations Support"
+  },
+  "seo-support-outsourcing-philippines": {
+    "existing": false,
+    "title": "SEO Task Management & Optimization Support",
+    "group": "growth",
+    "deliverable": "An SEO worklist with page health findings, change notes and release checkpoints.",
+    "example": "A title update conflicts with one in an approved campaign. Show both versions and let the site owner choose which enters the queue.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with approved brand material, source facts and the publisher’s review rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An SEO worklist with page health findings, change notes and release checkpoints.",
+    "workflow": [
+      {
+        "title": "Technical SEO Audit and On-Page Optimization Tasks",
+        "description": "Start with approved brand material, source facts and the publisher’s review rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Keyword Research, Content Optimization and Link Task Support",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Task Tracking, Reporting and Coordination With Your Team",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An SEO worklist with page health findings, change notes and release checkpoints."
+      }
+    ],
+    "start": "Bring approved brand material, source facts and the publisher’s review rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An SEO worklist with page health findings, change notes and release checkpoints."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved brand material, source facts and the publisher’s review rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/seo-support-outsourcing-philippines.jpg",
+    "alt": "An informal walk-through in the working space during Digital Marketing Operations Support"
+  },
+  "outsourced-content-writing": {
+    "existing": false,
+    "title": "Outsourced Content Writing Services",
+    "group": "growth",
+    "deliverable": "A content brief, draft and source log with versioned editorial feedback.",
+    "example": "A draft cites a claim for which the underlying source is unclear. Remove the assertion from the submitted draft and flag it for editorial verification.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with approved brand material, source facts and the publisher’s review rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A content brief, draft and source log with versioned editorial feedback.",
+    "workflow": [
+      {
+        "title": "Briefs and Project Outlines",
+        "description": "Start with approved brand material, source facts and the publisher’s review rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Streamlined Onboarding and 24-Hour Turnaround",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Collaboration with In-House Writing Teams",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A content brief, draft and source log with versioned editorial feedback."
+      }
+    ],
+    "start": "Bring approved brand material, source facts and the publisher’s review rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A content brief, draft and source log with versioned editorial feedback."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved brand material, source facts and the publisher’s review rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/outsourced-content-writing.jpg",
+    "alt": "A brief question between two colleagues during Receipt and Expense Documentation"
+  },
+  "social-media-management-virtual-assistant": {
+    "existing": false,
+    "title": "Social Media Management Virtual Assistant",
+    "group": "growth",
+    "deliverable": "A publishing calendar with approved assets, response rules and unresolved comments.",
+    "example": "A scheduled post references an offer that changes before publication. Pause that version and request the confirmed terms from the brand owner.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with approved brand material, source facts and the publisher’s review rules. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A publishing calendar with approved assets, response rules and unresolved comments.",
+    "workflow": [
+      {
+        "title": "Content calendar planning",
+        "description": "Start with approved brand material, source facts and the publisher’s review rules. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Post scheduling and publishing log",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Monthly engagement summary reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A publishing calendar with approved assets, response rules and unresolved comments."
+      }
+    ],
+    "start": "Bring approved brand material, source facts and the publisher’s review rules. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A publishing calendar with approved assets, response rules and unresolved comments."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide approved brand material, source facts and the publisher’s review rules. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/social-media-management-virtual-assistant.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Executive Calendar Management"
+  },
+  "philippines-data-entry-outsourcing": {
+    "existing": false,
+    "title": "Data Entry Specialists Outsourcing in the Philippines",
+    "group": "data",
+    "deliverable": "A structured data entry batch with source references, field-level validation and an exception register.",
+    "example": "Two attachments use the same filename but different dates. Use the confirmed source identifier to distinguish them and flag ambiguous rows.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A structured data entry batch with source references, field-level validation and an exception register.",
+    "workflow": [
+      {
+        "title": "Role scope and data types handled",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Quality control and accuracy checks",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Pricing and cost savings comparison",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A structured data entry batch with source references, field-level validation and an exception register."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A structured data entry batch with source references, field-level validation and an exception register."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/philippines-data-entry-outsourcing.jpg",
+    "alt": "An informal walk-through in the working space during CRM Administration"
+  },
+  "crm-data-entry": {
+    "existing": false,
+    "title": "CRM Data Entry Services in the Philippines",
+    "group": "data",
+    "deliverable": "A CRM import worklist with normalized values, candidate duplicates and records ready for review.",
+    "example": "Two contacts share a personal email in different company records. Keep their account assignments separate until the sales owner confirms their relationship.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A CRM import worklist with normalized values, candidate duplicates and records ready for review.",
+    "workflow": [
+      {
+        "title": "CRM record updates and normalization",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Deduplication and data hygiene process",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Customer insights and sales strategy support",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A CRM import worklist with normalized values, candidate duplicates and records ready for review."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A CRM import worklist with normalized values, candidate duplicates and records ready for review."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/crm-data-entry.jpg",
+    "alt": "A field note or paper worklist being updated during Sales Development Support"
+  },
+  "data-enrichment-services": {
+    "existing": false,
+    "title": "Data Enrichment Services",
+    "group": "data",
+    "deliverable": "An enrichment file with provenance columns, verification status and a list of uncertain matches.",
+    "example": "A contact is listed under two employers in different sources. Preserve dates and mark the role unconfirmed instead of overwriting the CRM record.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An enrichment file with provenance columns, verification status and a list of uncertain matches.",
+    "workflow": [
+      {
+        "title": "Enrichment sources and attributes added",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Validation and match-rate methodology",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Integration into CRM or database",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An enrichment file with provenance columns, verification status and a list of uncertain matches."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An enrichment file with provenance columns, verification status and a list of uncertain matches."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/data-enrichment-services.jpg",
+    "alt": "An anonymous workstation between appointments during Daily Transaction Coding"
+  },
+  "survey-data-entry": {
+    "existing": false,
+    "title": "Survey Data Entry Services",
+    "group": "data",
+    "deliverable": "A coded survey file with a data dictionary, source row references and rejected values.",
+    "example": "One survey answer contains both a selected option and contradictory free text. Preserve both and route the coding decision to the research lead.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A coded survey file with a data dictionary, source row references and rejected values.",
+    "workflow": [
+      {
+        "title": "Survey response capture and coding",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Accuracy checks and quality review",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Delivery formats and turnaround times",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A coded survey file with a data dictionary, source row references and rejected values."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A coded survey file with a data dictionary, source row references and rejected values."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/survey-data-entry.jpg",
+    "alt": "Checking a discrepancy against a second source during Accounts Payable and Receivable Virtual Assistant"
+  },
+  "operations-support": {
+    "existing": true,
+    "title": "CRM Data Management Outsourcing for Lean Operations Teams",
+    "group": "admin",
+    "deliverable": "A CRM review file with original record IDs, change explanations and exceptions for the database owner.",
+    "example": "A duplicate account uses two active billing contacts. Group the records as a candidate merge and document the linked deals so the CRM owner can select which account to keep.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with a current source record, task deadline and a named decision owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A CRM review file with original record IDs, change explanations and exceptions for the database owner.",
+    "workflow": [
+      {
+        "title": "Contact and account record cleanup and deduplication",
+        "description": "Start with a current source record, task deadline and a named decision owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Lead and deal data entry, enrichment and field standardization",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Pipeline hygiene audits with weekly update reporting",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A CRM review file with original record IDs, change explanations and exceptions for the database owner."
+      }
+    ],
+    "start": "Bring a current source record, task deadline and a named decision owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A CRM review file with original record IDs, change explanations and exceptions for the database owner."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a current source record, task deadline and a named decision owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/operations-support.jpg",
+    "alt": "A detail of the actual tools in use during Executive Calendar Management"
+  },
+  "tagalog-to-english-translation-services": {
+    "existing": false,
+    "title": "Professional Tagalog to English Translation Services",
+    "group": "admin",
+    "deliverable": "A translated draft, glossary and reviewer notes with ambiguities identified.",
+    "example": "A Tagalog term has several plausible meanings in an internal policy. Note the alternatives and use the approved glossary before finalizing.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with a current source record, task deadline and a named decision owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A translated draft, glossary and reviewer notes with ambiguities identified.",
+    "workflow": [
+      {
+        "title": "Native Tagalog Linguists",
+        "description": "Start with a current source record, task deadline and a named decision owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Translation Process and Quality Control",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Industries and Document Types Covered",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A translated draft, glossary and reviewer notes with ambiguities identified."
+      }
+    ],
+    "start": "Bring a current source record, task deadline and a named decision owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A translated draft, glossary and reviewer notes with ambiguities identified."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a current source record, task deadline and a named decision owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/tagalog-to-english-translation-services.jpg",
+    "alt": "Following up on one missing piece during Month-End Close Support"
+  },
+  "tagalog-proofreading-services": {
+    "existing": false,
+    "title": "Tagalog Proofreading and Translation Review",
+    "group": "admin",
+    "deliverable": "A proofread Tagalog document with tracked changes and a style and terminology list.",
+    "example": "A term appears in two spellings across one document. Check the approved glossary and preserve the source meaning while reconciling usage.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with a current source record, task deadline and a named decision owner. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A proofread Tagalog document with tracked changes and a style and terminology list.",
+    "workflow": [
+      {
+        "title": "Proofreading Workflow",
+        "description": "Start with a current source record, task deadline and a named decision owner. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Native Proofreader Team",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Quality Control Standards",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A proofread Tagalog document with tracked changes and a style and terminology list."
+      }
+    ],
+    "start": "Bring a current source record, task deadline and a named decision owner. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A proofread Tagalog document with tracked changes and a style and terminology list."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide a current source record, task deadline and a named decision owner. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/tagalog-proofreading-services.jpg",
+    "alt": "A quiet moment immediately after the task during Document Formatting"
+  },
+  "offshore-data-analyst-hiring": {
+    "existing": false,
+    "title": "Hire Offshore Data Analysts from the Philippines",
+    "group": "data",
+    "deliverable": "An analyst role scope with source access, reporting requirements and sample acceptance checks.",
+    "example": "A dashboard needs a metric currently defined differently by two teams. Present both definitions and have the business owner approve one before modeling.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with an approved source sample, target schema and an owner for exceptions. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "An analyst role scope with source access, reporting requirements and sample acceptance checks.",
+    "workflow": [
+      {
+        "title": "Role scope and analyst skill requirements",
+        "description": "Start with an approved source sample, target schema and an owner for exceptions. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Cost comparison vs in-house data team",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Hiring and onboarding process",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. An analyst role scope with source access, reporting requirements and sample acceptance checks."
+      }
+    ],
+    "start": "Bring an approved source sample, target schema and an owner for exceptions. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "An analyst role scope with source access, reporting requirements and sample acceptance checks."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide an approved source sample, target schema and an owner for exceptions. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/offshore-data-analyst-hiring.jpg",
+    "alt": "Someone retrieving an item from its normal storage during Daily Transaction Coding"
+  },
+  "accounts-receivable-collections": {
+    "existing": false,
+    "title": "Accounts Receivable Collections Support",
+    "group": "finance",
+    "deliverable": "A past-due follow-up list with approved correspondence, dispute notes and next review dates.",
+    "example": "A customer disputes one line in an overdue balance. Separate the disputed portion and ask the receivables owner how the rest should be pursued.",
+    "owner": "Your designated finance, compliance, clinical or legal professionals retain regulated decisions, approvals and final submissions. The team handles the agreed administrative work within assigned permissions.",
+    "intro": "Start with the relevant accounting period, source records and the assigned reviewer. Use a representative set of records to confirm which work is ready, which questions need a response, and what your reviewer expects before handoff.",
+    "description": "A past-due follow-up list with approved correspondence, dispute notes and next review dates.",
+    "workflow": [
+      {
+        "title": "Collections follow-up workflows",
+        "description": "Start with the relevant accounting period, source records and the assigned reviewer. Establish the review deadline and log any missing item before the first batch."
+      },
+      {
+        "title": "Overdue account management",
+        "description": "Check the current source against the working record. Preserve conflicting entries for review, including the source and the decision still needed."
+      },
+      {
+        "title": "Bad debt reduction approach",
+        "description": "Deliver the reviewed work alongside a list of unresolved items and owners. A past-due follow-up list with approved correspondence, dispute notes and next review dates."
+      }
+    ],
+    "start": "Bring the relevant accounting period, source records and the assigned reviewer. A redacted example helps define the first batch and its approval requirements.",
+    "questions": [
+      {
+        "question": "What will our reviewer receive?",
+        "answer": "A past-due follow-up list with approved correspondence, dispute notes and next review dates."
+      },
+      {
+        "question": "What needs to be in place before work begins?",
+        "answer": "Provide the relevant accounting period, source records and the assigned reviewer. Agree on who can resolve missing evidence or approve changes."
+      }
+    ],
+    "photo": "/service-catalog/accounts-receivable-collections.jpg",
+    "alt": "Preparing the next day’s materials during Project Coordination Support"
+  }
+}
