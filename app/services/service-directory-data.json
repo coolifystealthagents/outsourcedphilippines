@@ -1,0 +1,237 @@
+[
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/accounts-payable-processing-outsourcing-services",
+        "title": "Accounts Payable Processing Outsourcing Services",
+        "image": "/service-catalog/accounts-payable-processing-outsourcing-services.jpg"
+      },
+      {
+        "path": "/services/insurance-payment-posting",
+        "title": "Accounts Receivable & Payment Posting for Insurance Claims",
+        "image": "/service-catalog/insurance-payment-posting.jpg"
+      },
+      {
+        "path": "/services/accounts-receivable-collections",
+        "title": "Accounts Receivable Collections Support",
+        "image": "/service-catalog/accounts-receivable-collections.jpg"
+      },
+      {
+        "path": "/services/bir-compliance-accounting",
+        "title": "BIR Compliance & Audit-Ready Accounting",
+        "image": "/service-catalog/bir-compliance-accounting.jpg"
+      },
+      {
+        "path": "/services/bookkeeping-support",
+        "title": "Bookkeeping Support",
+        "image": "/design-photography/35029019.webp"
+      },
+      {
+        "path": "/services/cloud-accounting-setup",
+        "title": "Cloud Accounting Migration & Optimization (Xero / QuickBooks Online)",
+        "image": "/service-catalog/cloud-accounting-setup.jpg"
+      },
+      {
+        "path": "/services/outsourced-accountant-philippines",
+        "title": "Dedicated Outsourced Accountant or Full Accounting Team",
+        "image": "/service-catalog/outsourced-accountant-philippines.jpg"
+      },
+      {
+        "path": "/services/contract-management-outsourcing-philippines",
+        "title": "HR and Payroll Administration Outsourcing Philippines",
+        "image": "/service-catalog/contract-management-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/invoicing-and-billing-outsourcing",
+        "title": "Invoicing & Billing Services",
+        "image": "/service-catalog/invoicing-and-billing-outsourcing.jpg"
+      },
+      {
+        "path": "/services/accounts-receivable-outsourcing-philippines",
+        "title": "Outsourced Accounts Receivable and Collections Support",
+        "image": "/service-catalog/accounts-receivable-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/payroll-processing-outsourcing-philippines",
+        "title": "Payroll Processing Outsourcing in the Philippines",
+        "image": "/service-catalog/payroll-processing-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/bank-reconciliation-services",
+        "title": "Reconciliations & Financial Controls",
+        "image": "/service-catalog/bank-reconciliation-services.jpg"
+      },
+      {
+        "path": "/services/payment-disbursal-management",
+        "title": "Supplier Payment Disbursal & Remittance Scheduling",
+        "image": "/service-catalog/payment-disbursal-management.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/amazon-seller-account-support-virtual-assistant",
+        "title": "Amazon Seller Account Support Virtual Assistants in the Philippines",
+        "image": "/service-catalog/amazon-seller-account-support-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/data-enrichment-services",
+        "title": "Data Enrichment Services",
+        "image": "/service-catalog/data-enrichment-services.jpg"
+      },
+      {
+        "path": "/services/executive-administration",
+        "title": "Executive Administration",
+        "image": "/service-catalog/executive-administration.jpg"
+      },
+      {
+        "path": "/services/procure-to-pay-outsourcing",
+        "title": "Full Cycle Procure-to-Pay (P2P) Management",
+        "image": "/service-catalog/procure-to-pay-outsourcing.jpg"
+      },
+      {
+        "path": "/services/healthcare-administration",
+        "title": "Healthcare Administration",
+        "image": "/service-catalog/healthcare-administration.jpg"
+      },
+      {
+        "path": "/services/legal-administrative-support",
+        "title": "Legal Administrative Support",
+        "image": "/service-catalog/legal-administrative-support.jpg"
+      },
+      {
+        "path": "/services/operations-support",
+        "title": "Operations Support",
+        "image": "/service-catalog/operations-support.jpg"
+      },
+      {
+        "path": "/services/order-processing-outsourcing",
+        "title": "Order Processing and Order Entry Services",
+        "image": "/service-catalog/order-processing-outsourcing.jpg"
+      },
+      {
+        "path": "/services/tagalog-to-english-translation-services",
+        "title": "Professional Tagalog to English Translation Services",
+        "image": "/service-catalog/tagalog-to-english-translation-services.jpg"
+      },
+      {
+        "path": "/services/project-coordination",
+        "title": "Project Coordination",
+        "image": "/design-photography/7693730.webp"
+      },
+      {
+        "path": "/services/real-estate-administration",
+        "title": "Real Estate Administration",
+        "image": "/service-catalog/real-estate-administration.jpg"
+      },
+      {
+        "path": "/services/seo-support-outsourcing-philippines",
+        "title": "SEO Task Management & Optimization Support",
+        "image": "/service-catalog/seo-support-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/tagalog-proofreading-services",
+        "title": "Tagalog Proofreading and Translation Review",
+        "image": "/service-catalog/tagalog-proofreading-services.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/claims-processing-outsourcing-philippines",
+        "title": "Insurance Claims Data Entry and Follow-Up Support Philippines",
+        "image": "/service-catalog/claims-processing-outsourcing-philippines.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/claims-verification-and-authentication",
+        "title": "Claim Verification & Authentication Services",
+        "image": "/service-catalog/claims-verification-and-authentication.jpg"
+      },
+      {
+        "path": "/services/crm-data-entry",
+        "title": "CRM Data Entry Services in the Philippines",
+        "image": "/service-catalog/crm-data-entry.jpg"
+      },
+      {
+        "path": "/services/product-data-entry-outsourcing-philippines",
+        "title": "Data Entry Clerk Outsourcing in the Philippines for Product and Catalog Data",
+        "image": "/service-catalog/product-data-entry-outsourcing-philippines.jpg"
+      },
+      {
+        "path": "/services/philippines-data-entry-outsourcing",
+        "title": "Data Entry Specialists Outsourcing in the Philippines",
+        "image": "/service-catalog/philippines-data-entry-outsourcing.jpg"
+      },
+      {
+        "path": "/services/survey-data-entry",
+        "title": "Survey Data Entry Services",
+        "image": "/service-catalog/survey-data-entry.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/customer-experience",
+        "title": "Customer Experience",
+        "image": "/service-catalog/customer-experience.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Sales & marketing",
+    "items": [
+      {
+        "path": "/services/digital-marketing-operations",
+        "title": "Digital Marketing Operations",
+        "image": "/service-catalog/digital-marketing-operations.jpg"
+      },
+      {
+        "path": "/services/outsourced-content-writing",
+        "title": "Outsourced Content Writing Services",
+        "image": "/service-catalog/outsourced-content-writing.jpg"
+      },
+      {
+        "path": "/services/sales-development-support",
+        "title": "Sales Development Support",
+        "image": "/design-photography/7163386.webp"
+      },
+      {
+        "path": "/services/social-media-management-virtual-assistant",
+        "title": "Social Media Management Virtual Assistant",
+        "image": "/service-catalog/social-media-management-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/ecommerce-operations",
+        "title": "Ecommerce Operations",
+        "image": "/service-catalog/ecommerce-operations.jpg"
+      }
+    ]
+  },
+  {
+    "name": "People & staffing",
+    "items": [
+      {
+        "path": "/services/offshore-data-analyst-hiring",
+        "title": "Hire Offshore Data Analysts from the Philippines",
+        "image": "/service-photography/offshore-data-analyst-hiring.webp"
+      }
+    ]
+  }
+]
