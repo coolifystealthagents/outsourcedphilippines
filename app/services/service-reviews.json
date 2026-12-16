@@ -1,0 +1,236 @@
+{
+  "accounts-payable-processing-outsourcing-services": {
+    "scenario": "A supplier asks for payment status on a bill lacking receipt confirmation.",
+    "evidence": "Invoice reference, receipt state, and designated AP queue",
+    "check": "Check what the source supports before replying or releasing the invoice",
+    "owner": "AP owner"
+  },
+  "accounts-receivable-collections": {
+    "scenario": "A customer reports making a payment that has not appeared against an overdue invoice.",
+    "evidence": "Invoice ID, reported payment reference, and ledger state",
+    "check": "Check the payment trail under the approved collection procedure",
+    "owner": "Receivables owner"
+  },
+  "accounts-receivable-outsourcing-philippines": {
+    "scenario": "A customer pays two invoices together using a single bank reference.",
+    "evidence": "Payment amount, open balances, and remittance details",
+    "check": "Validate allocation before updating the account balance",
+    "owner": "Receivables reviewer"
+  },
+  "amazon-seller-account-support-virtual-assistant": {
+    "scenario": "A listing edit is staged but an image still awaits store approval.",
+    "evidence": "Product identifier, proposed edit, and image authorization status",
+    "check": "Approve the preview before the update is published",
+    "owner": "Seller account owner"
+  },
+  "bank-reconciliation-services": {
+    "scenario": "A transfer clears one account before the other account’s cutoff.",
+    "evidence": "Both statement references, value dates, and timing explanation",
+    "check": "Keep the difference open until the paired entry is confirmed",
+    "owner": "Reconciliation owner"
+  },
+  "bir-compliance-accounting": {
+    "scenario": "A corrected ledger export changes a figure on a draft review schedule.",
+    "evidence": "Original draft, revised export, and affected period",
+    "check": "Verify the source change before approving the accounting handoff",
+    "owner": "Authorized tax reviewer"
+  },
+  "bookkeeping-support": {
+    "scenario": "One business card charge includes several cost categories.",
+    "evidence": "Itemized receipt, account guide, and unresolved classification",
+    "check": "Confirm the split under the company’s documented rules",
+    "owner": "Finance reviewer"
+  },
+  "claims-processing-outsourcing-philippines": {
+    "scenario": "A claim package reaches intake without its required authorization reference.",
+    "evidence": "Claim ID, received documents, and missing field",
+    "check": "Confirm the package is administratively complete before routing it",
+    "owner": "Claims examiner"
+  },
+  "claims-verification-and-authentication": {
+    "scenario": "A submission includes two versions of the same supporting authorization.",
+    "evidence": "Version dates, claim reference, and verification status",
+    "check": "Determine which authorized source belongs to the claim record",
+    "owner": "Claims reviewer"
+  },
+  "cloud-accounting-setup": {
+    "scenario": "Opening balances in the test migration differ from the approved closing report.",
+    "evidence": "Conversion date, account map, and reconciliation difference",
+    "check": "Approve the balance correction before production access is expanded",
+    "owner": "Accounting system owner"
+  },
+  "contract-management-outsourcing-philippines": {
+    "scenario": "A draft addendum changes the notice date listed in the live tracker.",
+    "evidence": "Signed source term, proposed amendment, and approval state",
+    "check": "Use the operative agreement until the authorized owner confirms a change",
+    "owner": "Contracts manager"
+  },
+  "crm-data-entry": {
+    "scenario": "Two intake forms use different company names for one contact.",
+    "evidence": "Source dates, account references, and validation log",
+    "check": "Confirm the parent relationship before updating the CRM record",
+    "owner": "CRM reviewer"
+  },
+  "customer-experience": {
+    "scenario": "A customer reports that the issue reopened after a previous resolution.",
+    "evidence": "Case history, latest request, and next-update deadline",
+    "check": "Assign the reopened case and agree the next customer response",
+    "owner": "Customer experience lead"
+  },
+  "data-enrichment-services": {
+    "scenario": "An enrichment provider returns a company size that conflicts with approved research.",
+    "evidence": "Original field, provider source date, and verified comparison",
+    "check": "Confirm the evidence before overwriting the current entry",
+    "owner": "Data quality owner"
+  },
+  "digital-marketing-operations": {
+    "scenario": "Campaign copy changes after the landing page has been staged.",
+    "evidence": "Approved copy version, destination preview, and scheduled channels",
+    "check": "Verify the correct message appears in each placement before launch",
+    "owner": "Marketing lead"
+  },
+  "ecommerce-operations": {
+    "scenario": "A product variation changes while a pending order uses the old option.",
+    "evidence": "Product ID, approved variation, and affected order",
+    "check": "Confirm which listing and order records require separate updates",
+    "owner": "Store operations owner"
+  },
+  "executive-administration": {
+    "scenario": "A brief gets a late attachment after it was circulated to reviewers.",
+    "evidence": "Current agenda, outgoing version, and attachment approval",
+    "check": "Confirm a single current packet before the meeting",
+    "owner": "Executive office lead"
+  },
+  "healthcare-administration": {
+    "scenario": "A referral form lists a sender but lacks a required administrative contact field.",
+    "evidence": "Restricted referral reference, required field, and assigned practice queue",
+    "check": "Route the missing information through the practice’s approved process",
+    "owner": "Practice administrator"
+  },
+  "insurance-payment-posting": {
+    "scenario": "A payer remittance includes a partial payment and an adjustment.",
+    "evidence": "Remittance reference, posted amount, and unresolved adjustment",
+    "check": "Approve the posting treatment before closing the batch",
+    "owner": "Billing owner"
+  },
+  "invoicing-and-billing-outsourcing": {
+    "scenario": "A draft invoice has a quantity beyond the approved delivery record.",
+    "evidence": "Billing rule, delivery evidence, and disputed line",
+    "check": "Check the approved quantity before releasing the draft",
+    "owner": "Billing reviewer"
+  },
+  "legal-administrative-support": {
+    "scenario": "A revised exhibit arrives after a document packet is indexed.",
+    "evidence": "Matter reference, exhibit versions, and approved storage location",
+    "check": "Have the authorized legal owner confirm which version to file",
+    "owner": "Legal operations owner"
+  },
+  "offshore-data-analyst-hiring": {
+    "scenario": "Two reports use different definitions for the same measure.",
+    "evidence": "Source definitions, reporting windows, and affected charts",
+    "check": "Approve the rule before publishing the comparison",
+    "owner": "Analytics owner"
+  },
+  "operations-support": {
+    "scenario": "A request moves to a specialist whose acknowledgment is still pending.",
+    "evidence": "Original ticket, time of transfer, and current action due",
+    "check": "Verify acceptance and keep an update owner assigned",
+    "owner": "Operations lead"
+  },
+  "order-processing-outsourcing": {
+    "scenario": "A submitted order names a product variant missing from the approved catalog.",
+    "evidence": "Order reference, variant name, and customer contact state",
+    "check": "Confirm the correct SKU before sending the order to fulfillment",
+    "owner": "Order reviewer"
+  },
+  "outsourced-accountant-philippines": {
+    "scenario": "A draft schedule includes an item that needs accounting judgment.",
+    "evidence": "Source transaction, supporting policy reference, and open classification",
+    "check": "Resolve classification and approve any resulting entry",
+    "owner": "Authorized accounting owner"
+  },
+  "outsourced-content-writing": {
+    "scenario": "The approved outline changes after a source has been quoted in draft copy.",
+    "evidence": "Outline version, source citation, and affected paragraphs",
+    "check": "Review the new claim scope and evidence before publication",
+    "owner": "Editorial owner"
+  },
+  "payment-disbursal-management": {
+    "scenario": "A payment file includes an unverified account change.",
+    "evidence": "Payment batch ID, vendor change reference, and approval state",
+    "check": "Verify the payee separately before authorizing release",
+    "owner": "Disbursement owner"
+  },
+  "payroll-processing-outsourcing-philippines": {
+    "scenario": "A late adjustment changes input hours after the preview register was generated.",
+    "evidence": "Employee record reference, approved amendment, and revised pay period total",
+    "check": "Confirm the corrected preview before any payroll release",
+    "owner": "Payroll owner"
+  },
+  "philippines-data-entry-outsourcing": {
+    "scenario": "A source spreadsheet contains records with the same reference but different dates.",
+    "evidence": "Input versions, duplicate candidates, and validation status",
+    "check": "Confirm which source records the import should accept",
+    "owner": "Data operations reviewer"
+  },
+  "procure-to-pay-outsourcing": {
+    "scenario": "An order is received in parts while the supplier bills the full total.",
+    "evidence": "Purchase order, individual receipts, and invoice quantities",
+    "check": "Approve how the unmatched balance is handled",
+    "owner": "Procure-to-pay lead"
+  },
+  "product-data-entry-outsourcing-philippines": {
+    "scenario": "A supplier uses one attribute for size while the storefront separates two dimensions.",
+    "evidence": "Supplier specification, platform mapping, and exceptions",
+    "check": "Approve the corrected mapping before bulk publication",
+    "owner": "Catalog lead"
+  },
+  "project-coordination": {
+    "scenario": "An approval delay affects two downstream milestones.",
+    "evidence": "Approval request, dependent dates, and accountable teams",
+    "check": "Confirm which commitment changes and who issues the update",
+    "owner": "Project owner"
+  },
+  "real-estate-administration": {
+    "scenario": "Two property records share a street address but carry different unit references.",
+    "evidence": "Property IDs, source documents, and assigned reviewer",
+    "check": "Verify the unit mapping before updating the administrative record",
+    "owner": "Property manager"
+  },
+  "sales-development-support": {
+    "scenario": "A prospective customer asks to use a different contact method.",
+    "evidence": "Lead record, consent preference, and active sequence state",
+    "check": "Apply the approved preference before future contact",
+    "owner": "Sales development lead"
+  },
+  "seo-support-outsourcing-philippines": {
+    "scenario": "An editorial update proposes a title change that overlaps another published page.",
+    "evidence": "Current URL, target topic, and related published page",
+    "check": "Review useful differentiation before approving the change",
+    "owner": "SEO owner"
+  },
+  "social-media-management-virtual-assistant": {
+    "scenario": "An announcement changes after posts have been scheduled on several channels.",
+    "evidence": "Approved release text, channel schedule, and affected assets",
+    "check": "Verify replacement copy and timing on each channel",
+    "owner": "Social media owner"
+  },
+  "survey-data-entry": {
+    "scenario": "A response contains a skipped item and a separately marked answer.",
+    "evidence": "Survey ID, codebook rule, and source response",
+    "check": "Identify how the response should be coded under the approved rules",
+    "owner": "Survey data reviewer"
+  },
+  "tagalog-proofreading-services": {
+    "scenario": "A draft uses two different terms for the same service across sections.",
+    "evidence": "Source copy, glossary, and marked-up alternatives",
+    "check": "Confirm the preferred usage before finalizing the proof",
+    "owner": "Language reviewer"
+  },
+  "tagalog-to-english-translation-services": {
+    "scenario": "A source sentence contains a term with two plausible meanings in context.",
+    "evidence": "Source passage, glossary candidates, and translator note",
+    "check": "Resolve the ambiguity before approving the English version",
+    "owner": "Translation reviewer"
+  }
+}

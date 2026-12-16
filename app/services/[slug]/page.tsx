@@ -34,7 +34,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
   const { slug } = await params;
   const brief = serviceBriefs[slug];
   if (brief && !brief.existing) {
-    return <><Header /><main id="main-content"><NewPublishedService service={brief} /></main><Footer /></>;
+    return <><Header /><main id="main-content"><NewPublishedService service={brief} slug={slug} /></main><Footer /></>;
   }
 
   const service = fleetServices.find((item) => item.slug === slug);
