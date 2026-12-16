@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/bpo-industry-in-philippines.before.md",
   "before_sha256": "143312119a7b4dd71ba447e76da19b106ead7e43b5f7b8f07e6a1f3d1e48a153",
   "audit_path": "publishing/humanizer/bpo-industry-in-philippines.audit.md",
-  "final_sha256": "510f271beeea7b47716646a8230f0318e579ce26aa71f95e01aad15b19f4ca21",
+  "final_sha256": "c052857b2f09f0ee1ae1d1366d4183d701d81a09e6fe1793eb407bb1bdcd486b",
   "passes": [
     "humanize",
     "audit",
@@ -21,7 +21,7 @@
     "Frequently Asked Questions",
     "What makes the Philippines a leader in BPO?",
     "Which sectors are prominent in Philippine BPO?",
-    "References"
+    "Where these facts come from"
   ],
   "unreviewed_sections": [],
   "plain_language_review": true,

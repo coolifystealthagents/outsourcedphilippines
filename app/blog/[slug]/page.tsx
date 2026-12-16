@@ -4,6 +4,7 @@ import { StickyArticleToc } from '../../sticky-article-toc';
 import { blogBasics, blogDetails, blogPosts, site } from '../../data';
 import { topVirtualAssistantCompaniesDescription, topVirtualAssistantCompaniesSlug, topVirtualAssistantCompaniesTitle, topVirtualAssistantCompaniesUrl, TopVirtualAssistantCompaniesArticle } from './top-virtual-assistant-companies-article';
 import { EditorialAutoNavigator } from '../../editorial-toc';
+import { BpoIndustryArticle } from './bpo-industry-article';
 import { resolveArticleHero } from '../../editorial';
 import { resolveBlogPublishedDate } from '../blog-listing';
 const readerDate = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -51,6 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function Post({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   if (slug === topVirtualAssistantCompaniesSlug) return <TopVirtualAssistantCompaniesArticle />;
+  if (slug === 'bpo-industry-in-philippines') return <BpoIndustryArticle />;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const detail = blogDetails[post.slug as DetailSlug];

@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "bpo-industry-in-philippines",
+    "title": "BPO Industry in the Philippines",
+    "excerpt": "Explore bpo industry in philippines with practical steps, examples, and checks for deciding how to apply it to your workflow.",
+    "minutes": 6,
+    "publishedAt": "2026-12-15",
+    "heroImage": "/thumbnails/december-15/bpo-industry-in-philippines.png"
+  },
+  {
     "slug": "philippines-virtual-assistant-calendar-management",
     "title": "Philippines virtual assistant calendar management checklist",
     "excerpt": "Set safe rules for scheduling, rescheduling, meeting notes, and calendar privacy.",
