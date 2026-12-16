@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "philippines-call-center",
+    "title": "Philippines Call Center Industry",
+    "excerpt": "Explore philippines call center with practical steps, examples, and checks for deciding how to apply it to your workflow.",
+    "minutes": 4,
+    "publishedAt": "2026-12-16",
+    "heroImage": "/thumbnails/december-16/philippines-call-center.png"
+  },
+  {
     "slug": "bpo-industry-in-philippines",
     "title": "BPO Industry in the Philippines",
     "excerpt": "Explore bpo industry in philippines with practical steps, examples, and checks for deciding how to apply it to your workflow.",

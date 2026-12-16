@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/philippines-call-center.before.md",
+  "before_sha256": "d75199513a36a09cfa2da911e787b6e5f4204c9d5a29c5237da04a650b01acd7",
+  "audit_path": "publishing/humanizer/philippines-call-center.audit.md",
+  "final_sha256": "f34a3122a50f2a33dcc155407124cf2e875b5cae4f9cba1bfce7ab3da3b631c6",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Philippines Call Center Industry",
+    "Impact of Philippine offshore call centers",
+    "Overview of top call centers in 2024",
+    "Services offered by Philippine call centers",
+    "Advantages of outsourcing call center operations",
+    "Service handoff",
+    "Trends shaping the call center industry",
+    "Frequently Asked Questions",
+    "Why are Philippine call centers popular?",
+    "What services do these call centers provide?",
+    "Where these facts come from"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
