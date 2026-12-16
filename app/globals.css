@@ -109,3 +109,10 @@ body{overflow-x:clip}
 /* Policy pages: compact opening and readable mobile measure. */
 .legal-hero{padding:32px 0}.legal-hero h1{margin:16px 0 22px;font-size:clamp(38px,4.4vw,60px);line-height:1.05}.legal-card{margin:28px auto 36px;border-radius:8px}.legal-card a{text-decoration:underline;text-underline-offset:3px}.legal-card>p:last-child{margin-bottom:0}
 @media(max-width:600px){.legal-hero{padding:26px 0}.legal-card{padding:22px 20px;margin:24px auto}.legal-hero .lead{font-size:18px}}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href*="/blog/"]) body main > article > div.editorial-layout > div.editorial-content > div.va-company-body.bespoke-article-body > section.va-compare-section > h2{color:#a2adb8!important}
+html:root:has(link[rel="canonical"]:is([href="https://outsourcedphilippines.com"],[href="https://outsourcedphilippines.com/"])) body main > section.container.closing-card > div > p.eyebrow.light{color:#000000!important}
+html:root:has(link[rel="canonical"]:is([href="https://outsourcedphilippines.com"],[href="https://outsourcedphilippines.com/"])) body main > section.container.closing-card > div > p{color:#000000!important}
+html:root:has(link[rel="canonical"][href$="/contact-us"]) body main > section > div > div > p{color:#8c4330!important}
