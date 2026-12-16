@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/bpo-industry-in-philippines.before.md",
+  "before_sha256": "143312119a7b4dd71ba447e76da19b106ead7e43b5f7b8f07e6a1f3d1e48a153",
+  "audit_path": "publishing/humanizer/bpo-industry-in-philippines.audit.md",
+  "final_sha256": "510f271beeea7b47716646a8230f0318e579ce26aa71f95e01aad15b19f4ca21",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "BPO Industry in the Philippines",
+    "Overview of the BPO industry in the Philippines",
+    "Top BPO firms and their specialties",
+    "Industry growth and trends in 2023",
+    "Benefits of partnering with Philippine BPO companies",
+    "Challenges and future outlook",
+    "Service Handoff",
+    "Frequently Asked Questions",
+    "What makes the Philippines a leader in BPO?",
+    "Which sectors are prominent in Philippine BPO?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
