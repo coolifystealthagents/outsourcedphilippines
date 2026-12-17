@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "virtual-assistant-from-the-philippines",
+    "title": "Virtual Assistants from the Philippines",
+    "excerpt": "Explore virtual assistant from the philippines with practical steps, examples, and checks for deciding how to apply it to your workflow.",
+    "minutes": 6,
+    "publishedAt": "2026-12-17",
+    "heroImage": "/thumbnails/december-17/virtual-assistant-from-the-philippines.png"
+  },
+  {
     "slug": "philippines-call-center",
     "title": "Philippines Call Center Industry",
     "excerpt": "Explore philippines call center with practical steps, examples, and checks for deciding how to apply it to your workflow.",

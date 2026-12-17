@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/virtual-assistant-from-the-philippines.before.md",
+  "before_sha256": "5e518b054c193ac2c370592600811511deca2dae3cc85a15b64e1b0af0d7f19b",
+  "audit_path": "publishing/humanizer/virtual-assistant-from-the-philippines.audit.md",
+  "final_sha256": "8aa2684a15add1ff360d1a86db2e7da823191bc8cd2b54e37d0f43791b3d0de8",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Virtual Assistants from the Philippines",
+    "Overview of Virtual Assistant Services in the Philippines",
+    "Benefits of Hiring Filipino Virtual Assistants",
+    "Popular Platforms and Job Opportunities",
+    "Typical Tasks Handled by Virtual Assistants",
+    "How to Work Effectively with a Virtual Assistant",
+    "Service handoff",
+    "Frequently Asked Questions",
+    "What tasks can Filipino virtual assistants perform?",
+    "Where can I find Filipino virtual assistants?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
