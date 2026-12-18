@@ -7,6 +7,7 @@ import { EditorialAutoNavigator } from '../../editorial-toc';
 import { BpoIndustryArticle } from './bpo-industry-article';
 import { PhilippinesCallCenterArticle } from './philippines-call-center-article';
 import { VirtualAssistantFromThePhilippinesArticle } from './virtual-assistant-from-the-philippines-article';
+import { OffshoreStaffingAgencyArticle } from './offshore-staffing-agency-article';
 import { resolveArticleHero } from '../../editorial';
 import { resolveBlogPublishedDate } from '../blog-listing';
 const readerDate = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
@@ -57,6 +58,7 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   if (slug === 'bpo-industry-in-philippines') return <BpoIndustryArticle />;
   if (slug === 'philippines-call-center') return <PhilippinesCallCenterArticle />;
   if (slug === 'virtual-assistant-from-the-philippines') return <VirtualAssistantFromThePhilippinesArticle />;
+  if (slug === 'offshore-staffing-agency') return <OffshoreStaffingAgencyArticle />;
   const post = blogPosts.find((item) => item.slug === slug);
   if (!post) notFound();
   const detail = blogDetails[post.slug as DetailSlug];
