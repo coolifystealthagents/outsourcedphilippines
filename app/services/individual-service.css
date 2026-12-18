@@ -1,0 +1,76 @@
+/* Scoped to individual service pages; the directory and global chrome retain their existing styles. */
+.ph-service { --ph-content: 1180px; color: var(--ink); background: var(--paper); }
+.ph-service .ph-shell { width: min(var(--ph-content), calc(100% - 48px)); margin-inline: auto; }
+.ph-service .ph-hero { background: var(--forest); color: white; padding: 24px 0 42px; }
+.ph-service .ph-breadcrumb { display: flex; gap: 10px; align-items: center; color: #d8e4de; font-size: 13px; margin-bottom: 24px; }
+.ph-service .ph-breadcrumb a:hover { text-decoration: underline; }
+.ph-service .ph-hero-grid { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); gap: clamp(28px, 4vw, 58px); align-items: center; }
+.ph-service h1 { font-size: clamp(32px, 3.55vw, 51px); line-height: 1.05; font-weight: 400; letter-spacing: -.025em; margin: 0 0 18px; text-wrap: balance; overflow-wrap: anywhere; }
+.ph-service .ph-hero-copy > p { font-size: 18px; line-height: 1.65; color: #e1e9e4; margin: 0; max-width: 64ch; }
+.ph-service .ph-actions { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; margin-top: 24px; }
+.ph-service .ph-text-link { display: inline-flex; padding-block: 10px; border-bottom: 1px solid #aabfb6; gap: 6px; color: white; font-weight: 700; }
+.ph-service .ph-photo-frame { overflow: hidden; margin: 0; border-radius: 18px; background: #d9d3c5; }
+.ph-service .ph-photo-frame img { width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; transition: transform .5s ease; }
+.ph-service .ph-photo-frame:hover img { transform: scale(1.025); }
+.ph-service .ph-jumps { background: var(--cream); border-bottom: 1px solid var(--line); }
+.ph-service .ph-jumps .ph-shell { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding-block: 10px; }
+.ph-service .ph-jumps a { display: inline-flex; align-items: center; padding: 10px 0; font-size: 14px; font-weight: 700; color: var(--forest); text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #a8b7ad; }
+.ph-service .ph-section { padding: clamp(34px, 4vw, 62px) 0; scroll-margin-top: 110px; }
+.ph-service .ph-cream { background: var(--cream); }
+.ph-service .ph-editorial { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr); gap: clamp(26px, 5vw, 72px); align-items: start; }
+.ph-service .ph-reverse { grid-template-columns: minmax(0, .74fr) minmax(0, 1.26fr); }
+.ph-service h2 { font-size: clamp(29px, 3.1vw, 43px); line-height: 1.12; letter-spacing: -.025em; color: var(--forest); margin: 0 0 17px; text-wrap: balance; }
+.ph-service h3 { font-size: 24px; line-height: 1.25; margin: 0 0 10px; color: var(--forest); }
+.ph-service p, .ph-service li { font-size: 16px; line-height: 1.7; }
+.ph-service .ph-section p { color: #45554e; margin: 0 0 14px; }
+.ph-service .ph-section p:last-child { margin-bottom: 0; }
+.ph-service .ph-feature { background: var(--forest); color: #fff; padding: 28px; border-radius: 18px; align-self: start; }
+.ph-service .ph-feature h3 { color: white; font-size: 30px; }
+.ph-service .ph-feature p { color: #e4ede7; }
+.ph-service .ph-light-link { color: #f0e9ff; font-weight: 700; display: inline-block; margin-top: 18px; text-decoration: underline; text-underline-offset: 4px; }
+.ph-service .ph-checklist, .ph-service .ph-plain-list { list-style: none; margin: 0; padding: 0; }
+.ph-service .ph-checklist li { position: relative; padding-left: 27px; margin-bottom: 10px; }
+.ph-service .ph-checklist li::before { content: '✓'; position: absolute; top: 0; left: 0; color: #2a6655; font-weight: 800; }
+.ph-service .ph-feature .ph-checklist li::before, .ph-service .ph-dark .ph-checklist li::before { color: var(--lilac); }
+.ph-service .ph-checklist li:last-child { margin-bottom: 0; }
+.ph-service .ph-task-list article, .ph-service .ph-examples article { padding: 0 0 19px; border-bottom: 1px solid var(--line); margin: 0 0 19px; }
+.ph-service .ph-task-list article:last-child, .ph-service .ph-examples article:last-child { padding: 0; margin: 0; border: 0; }
+.ph-service .ph-task-list h3 { display: flex; align-items: center; gap: 10px; }
+.ph-service .ph-task-icon { display: grid; flex: 0 0 27px; height: 27px; place-items: center; border-radius: 50%; font: 700 16px/1 var(--font); color: var(--forest); background: var(--lilac); }
+.ph-service .ph-compact { margin-top: 20px; }
+.ph-service .ph-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 0 38px; margin-top: 28px; border-top: 1px solid var(--line); }
+.ph-service .ph-steps article { padding: 21px 0; border-bottom: 1px solid var(--line); }
+.ph-service .ph-steps article:last-child:nth-child(odd) { grid-column: 1/-1; }
+.ph-service .ph-plain-list li { padding: 5px 0; color: #45554e; }
+.ph-service .ph-inputs { margin-top: 20px; }
+.ph-service .ph-inputs ul { columns: 2; column-gap: 40px; }
+.ph-service .ph-inputs li { break-inside: avoid; }
+.ph-service .ph-dark { background: var(--forest); color: #edf4ef; }
+.ph-service .ph-dark h2, .ph-service .ph-dark h3 { color: #fff; }
+.ph-service .ph-dark p { color: #edf4ef; }
+.ph-service .ph-example-photo { margin-top: 18px; }
+.ph-service .ph-scope-sample { padding: 0 0 30px; --scope-paper: var(--cream); }
+.ph-service .ph-scope-sample section { border: 1px solid var(--line); border-radius: 18px; padding: 24px !important; }
+.ph-service .ph-faq-heading { text-align: center; max-width: 650px; margin: 0 auto 23px; }
+.ph-service .ph-faq { max-width: 820px; margin: auto; }
+.ph-service .ph-faq details { border-bottom: 1px solid var(--line); padding: 17px 0; }
+.ph-service .ph-faq details:first-child { border-top: 1px solid var(--line); }
+.ph-service .ph-faq summary { cursor: pointer; font-size: 17px; font-weight: 700; color: var(--forest); line-height: 1.5; }
+.ph-service .ph-faq details p { margin: 12px 0 0; }
+.ph-service .ph-related nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 36px; }
+.ph-service .ph-related a { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--line); padding: 14px 0; font-weight: 700; color: var(--forest); }
+.ph-service .ph-related a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ph-service .ph-closing { background: var(--forest); color: white; padding: 42px 0; }
+.ph-service .ph-closing .ph-shell { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
+.ph-service .ph-closing h2 { color: white; }
+.ph-service .ph-closing p { color: #e0e9e3; margin: 0; max-width: 65ch; }
+.ph-service .ph-closing .btn { flex-shrink: 0; }
+.ph-service a:focus-visible, .ph-service summary:focus-visible { outline: 3px solid #976fee; outline-offset: 4px; }
+@media (max-width: 900px) { .ph-service .ph-hero-grid { grid-template-columns: minmax(0,1fr) minmax(0,.85fr); gap: 24px; } .ph-service .ph-editorial, .ph-service .ph-reverse { gap: 26px; } }
+@media (max-width: 760px) { .ph-service .ph-shell { width: calc(100% - 36px); } .ph-service .ph-hero { padding: 20px 0 28px; } .ph-service .ph-hero-grid, .ph-service .ph-editorial, .ph-service .ph-reverse, .ph-service .ph-steps, .ph-service .ph-related nav { grid-template-columns: 1fr; } .ph-service .ph-hero-grid { gap: 22px; } .ph-service h1 { font-size: clamp(27px, 8vw, 42px); } .ph-service .ph-hero-copy > p { font-size: 16px; } .ph-service .ph-actions { margin-top: 18px; gap: 12px 18px; } .ph-service .ph-photo-frame { border-radius: 12px; } .ph-service .ph-jumps .ph-shell { gap: 2px 19px; } .ph-service .ph-jumps a { padding: 8px 0; font-size: 13px; } .ph-service .ph-feature { padding: 21px; } .ph-service .ph-inputs ul { columns: 1; } .ph-service .ph-closing .ph-shell { flex-direction: column; align-items: flex-start; gap: 20px; } .ph-service .ph-steps article:last-child:nth-child(odd) { grid-column: auto; } .ph-service .ph-section { scroll-margin-top: 90px; } }
+@media (prefers-reduced-motion: reduce) { .ph-service .ph-photo-frame img { transition: none; } .ph-service .ph-photo-frame:hover img { transform: none; } }
+.ph-service .ph-dark ul + p { margin-top: 18px; }
+.ph-service h1.ph-long-title { font-size: clamp(30px, 3.1vw, 45px); }
+@media (max-width: 760px) { .ph-service h1.ph-long-title { font-size: clamp(25px, 7vw, 37px); } }
+.ph-service .ph-anchor { display: block; height: 0; scroll-margin-top: 110px; }
+@media (max-width: 760px) { .ph-service .ph-anchor { scroll-margin-top: 90px; } }

@@ -55,7 +55,7 @@
       {
         "path": "/services/payroll-processing-outsourcing-philippines",
         "title": "Payroll Processing Outsourcing in the Philippines",
-        "image": "/service-catalog/payroll-processing-outsourcing-philippines.jpg"
+        "image": "/service-photography/payroll-processing-outsourcing-philippines-workflow.webp"
       },
       {
         "path": "/services/bank-reconciliation-services",
@@ -115,7 +115,7 @@
       {
         "path": "/services/tagalog-to-english-translation-services",
         "title": "Professional Tagalog to English Translation Services",
-        "image": "/service-catalog/tagalog-to-english-translation-services.jpg"
+        "image": "/service-photography/tagalog-to-english-translation-services-workflow.webp"
       },
       {
         "path": "/services/project-coordination",
@@ -135,7 +135,7 @@
       {
         "path": "/services/tagalog-proofreading-services",
         "title": "Tagalog Proofreading and Translation Review",
-        "image": "/service-catalog/tagalog-proofreading-services.jpg"
+        "image": "/service-photography/tagalog-proofreading-services-workflow.webp"
       }
     ]
   },
@@ -185,7 +185,7 @@
       {
         "path": "/services/customer-experience",
         "title": "Customer Experience",
-        "image": "/service-catalog/customer-experience.jpg"
+        "image": "/service-photography/customer-experience-workflow.webp"
       }
     ]
   },
@@ -200,7 +200,7 @@
       {
         "path": "/services/outsourced-content-writing",
         "title": "Outsourced Content Writing Services",
-        "image": "/service-catalog/outsourced-content-writing.jpg"
+        "image": "/service-photography/outsourced-content-writing-workflow.webp"
       },
       {
         "path": "/services/sales-development-support",
@@ -210,7 +210,7 @@
       {
         "path": "/services/social-media-management-virtual-assistant",
         "title": "Social Media Management Virtual Assistant",
-        "image": "/service-catalog/social-media-management-virtual-assistant.jpg"
+        "image": "/service-photography/social-media-management-virtual-assistant-workflow.webp"
       }
     ]
   },
@@ -220,7 +220,7 @@
       {
         "path": "/services/ecommerce-operations",
         "title": "Ecommerce Operations",
-        "image": "/service-catalog/ecommerce-operations.jpg"
+        "image": "/service-photography/ecommerce-operations-workflow.webp"
       }
     ]
   },
@@ -230,7 +230,7 @@
       {
         "path": "/services/offshore-data-analyst-hiring",
         "title": "Hire Offshore Data Analysts from the Philippines",
-        "image": "/service-photography/offshore-data-analyst-hiring.webp"
+        "image": "/service-photography/offshore-data-analyst-hiring-workflow.webp"
       }
     ]
   }
