@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "offshore-staffing-agency",
+    "title": "Offshore Staffing Agency",
+    "excerpt": "Explore offshore staffing agency with practical steps, examples, and checks for deciding how to apply it to your workflow.",
+    "minutes": 7,
+    "publishedAt": "2026-12-18",
+    "heroImage": "/thumbnails/december-18/offshore-staffing-agency.png"
+  },
+  {
     "slug": "virtual-assistant-from-the-philippines",
     "title": "Virtual Assistants from the Philippines",
     "excerpt": "Explore virtual assistant from the philippines with practical steps, examples, and checks for deciding how to apply it to your workflow.",
