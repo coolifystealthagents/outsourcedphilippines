@@ -76,7 +76,7 @@ export const blogPosts = [
     "title": "Business Process Outsourcing",
     "excerpt": "A comprehensive overview of business process outsourcing, highlighting its services, industry applications, benefits, and guidance on choosing the right provider.",
     "minutes": 5,
-    "publishedAt": "2026-12-19",
+    "publishedAt": "2026-12-29",
     "heroImage": "/thumbnails/december-19/business-process-outsourcing.png"
   },
   {
