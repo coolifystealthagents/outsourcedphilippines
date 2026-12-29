@@ -9,7 +9,7 @@ const SITE = 'https://outsourcedphilippines.com';
 const SLUG = 'business-process-outsourcing';
 const TITLE = 'Business Process Outsourcing';
 const DESCRIPTION = 'A comprehensive overview of business process outsourcing, highlighting its services, industry applications, benefits, and guidance on choosing the right provider.';
-const PUBLISHED = '2026-12-19';
+const PUBLISHED = '2026-12-29';
 const HERO = '/thumbnails/december-19/business-process-outsourcing.png';
 
 type Block =
