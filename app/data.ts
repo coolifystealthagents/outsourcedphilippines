@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "business-process-outsourcing",
+    "title": "Business Process Outsourcing",
+    "excerpt": "A comprehensive overview of business process outsourcing, highlighting its services, industry applications, benefits, and guidance on choosing the right provider.",
+    "minutes": 5,
+    "publishedAt": "2026-12-19",
+    "heroImage": "/thumbnails/december-19/business-process-outsourcing.png"
+  },
+  {
     "slug": "offshore-staffing-agency",
     "title": "Offshore Staffing Agency",
     "excerpt": "Explore offshore staffing agency with practical steps, examples, and checks for deciding how to apply it to your workflow.",
