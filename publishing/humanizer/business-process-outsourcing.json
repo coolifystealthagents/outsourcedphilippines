@@ -4,7 +4,7 @@
   "before_path": "publishing/humanizer/business-process-outsourcing.before.md",
   "before_sha256": "c9b49a1ee4426c2eaaae1c71a7ee4b7d1a48d7400528ad2460c5d5fbff5b90e0",
   "audit_path": "publishing/humanizer/business-process-outsourcing.audit.md",
-  "final_sha256": "1a4965e1b626c931bf37b655100eb718d9a0d3beb1564040e4aaa075f1728ab5",
+  "final_sha256": "0b21619a04ebb25df0614c381533da17037f50a24ab1d7986b31f2e46e1619a3",
   "passes": [
     "humanize",
     "audit",
@@ -51,5 +51,11 @@
   ],
   "unreviewed_sections": [],
   "plain_language_review": true,
-  "facts_preserved": true
+  "facts_preserved": true,
+  "calendar_only": {
+    "previous_sha256": "1a4965e1b626c931bf37b655100eb718d9a0d3beb1564040e4aaa075f1728ab5",
+    "day": "2026-12-29",
+    "parent": "f2a6426cbe3b9c5f5ecebb3c90a66d820a84fc93",
+    "prose_identical": true
+  }
 }
