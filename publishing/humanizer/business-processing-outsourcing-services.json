@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/business-processing-outsourcing-services.before.md",
+  "before_sha256": "cedfda35ed7632fae28b4a847141bc11c23b583dc74e707e0c194bb6779937f6",
+  "audit_path": "publishing/humanizer/business-processing-outsourcing-services.audit.md",
+  "final_sha256": "0310e1ca0eb948738c4dc4c9aba0ba75cf4c52fc5810fb447ba6875a33f17cdc",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Business Processing Outsourcing Services",
+    "Defining Business Processing Outsourcing Services",
+    "Types of Services Offered by BPO Companies",
+    "How to Evaluate BPO Providers",
+    "Benefits of Using BPO Services",
+    "Practical Guide to Choosing the Best BPO Company",
+    "Case Examples of Successful BPO Engagements",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

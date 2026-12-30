@@ -72,6 +72,14 @@ export const services = [
 
 export const blogPosts = [
   {
+    "slug": "business-processing-outsourcing-services",
+    "title": "Business Processing Outsourcing Services",
+    "excerpt": "An insightful guide to business processing outsourcing services, detailing service types, evaluation criteria, and practical advice for selecting the best BPO companies.",
+    "minutes": 5,
+    "publishedAt": "2026-12-30",
+    "heroImage": "/thumbnails/december-30/business-processing-outsourcing-services.png"
+  },
+  {
     "slug": "business-process-outsourcing",
     "title": "Business Process Outsourcing",
     "excerpt": "A comprehensive overview of business process outsourcing, highlighting its services, industry applications, benefits, and guidance on choosing the right provider.",
