@@ -1,0 +1,60 @@
+const photos = [
+  {"src": "/section-images/D-I33-002.webp", "alt": "Team members reviewing onboarding at a laptop"},
+  {"src": "/section-images/D-OFFICE-028.webp", "alt": "Assistant reviewing paperwork"},
+  {"src": "/section-images/D-OFFICE-026.webp", "alt": "Assistant taking notes"},
+  {"src": "/section-images/D-OFFICE-030.webp", "alt": "Assistant at a computer"},
+  {"src": "/section-images/D-OFFICE-025.webp", "alt": "Assistant handling a call"},
+  {"src": "/section-images/D-OFFICE-029.webp", "alt": "Assistant taking notes"},
+  {"src": "/section-images/D-OFFICE-024.webp", "alt": "Assistant handling a call"},
+  {"src": "/section-images/D-OFFICE-023.webp", "alt": "Assistant taking notes"},
+  {"src": "/section-images/D-OFFICE-027.webp", "alt": "Assistant handling a call"},
+  {"src": "/section-images/D-OFFICE-031.webp", "alt": "Assistant at a computer"},
+];
+
+const sections: Record<string, number[]> = {
+  "accounts-payable-processing-outsourcing-services": [0, 1],
+  "insurance-payment-posting": [0, 1],
+  "accounts-receivable-collections": [2, 1],
+  "bir-compliance-accounting": [0, 1],
+  "bookkeeping-support": [3, 1],
+  "cloud-accounting-setup": [2, 1],
+  "outsourced-accountant-philippines": [1, 2],
+  "contract-management-outsourcing-philippines": [4, 1],
+  "invoicing-and-billing-outsourcing": [4, 1],
+  "accounts-receivable-outsourcing-philippines": [3, 1],
+  "payroll-processing-outsourcing-philippines": [5, 1],
+  "bank-reconciliation-services": [1, 2],
+  "payment-disbursal-management": [6, 1],
+  "amazon-seller-account-support-virtual-assistant": [5, 1],
+  "data-enrichment-services": [7, 1],
+  "executive-administration": [7, 1],
+  "procure-to-pay-outsourcing": [8, 1],
+  "healthcare-administration": [1, 2],
+  "legal-administrative-support": [4, 1],
+  "operations-support": [9, 1],
+  "order-processing-outsourcing": [8, 1],
+  "tagalog-to-english-translation-services": [9, 1],
+  "project-coordination": [6, 1],
+  "real-estate-administration": [3, 1],
+  "seo-support-outsourcing-philippines": [6, 1],
+  "tagalog-proofreading-services": [8, 1],
+  "claims-processing-outsourcing-philippines": [5, 1],
+  "claims-verification-and-authentication": [8, 1],
+  "crm-data-entry": [9, 1],
+  "product-data-entry-outsourcing-philippines": [6, 1],
+  "philippines-data-entry-outsourcing": [4, 1],
+  "survey-data-entry": [7, 1],
+  "customer-experience": [1, 2],
+  "digital-marketing-operations": [2, 1],
+  "outsourced-content-writing": [7, 1],
+  "sales-development-support": [2, 1],
+  "social-media-management-virtual-assistant": [3, 1],
+  "ecommerce-operations": [5, 1],
+  "offshore-data-analyst-hiring": [0, 1],
+};
+
+export function sectionPhoto(slug: string, slot: number) {
+  const route = slug.split("/").filter(Boolean).pop() || "";
+  const index = sections[route]?.[slot] ?? (slot % photos.length);
+  return photos[index] ?? photos[0];
+}

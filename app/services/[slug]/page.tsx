@@ -1,3 +1,4 @@
+import { sectionPhoto } from "../../../section-photos";
 import ScopeExample from "../ScopeExample";
 import editorialRecords from "../editorial-content.json";
 import serviceReviews from "../service-reviews.json";
@@ -77,7 +78,7 @@ export default async function ServicePage({ params }: ServicePageProps) {
   const faq = [...service.faqs, ...(extra && review ? [{ question: 'Who reviews this exception?', answer: `${review.owner}. Record the source evidence and the pending decision before closing the item.` }] : []), {question: content.question, answer: content.answer}, {question: content.secondQuestion, answer: content.secondAnswer}];
   const heroPhoto = brief?.photo ?? fieldPhotos[service.slug][0];
   const photos = content.photo ? { src: content.photo, alt: content.photoAlt! } : { src: heroPhoto, alt: content.alt };
-  const examplePhoto = content.secondaryPhoto ? { src: content.secondaryPhoto, alt: content.secondaryAlt!, width: content.secondaryWidth!, height: content.secondaryHeight! } : { src: heroPhoto, alt: content.alt, width: content.width, height: content.height };
+  const examplePhoto = { ...sectionPhoto(slug, 0), width: 2048, height: 1374 };
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
